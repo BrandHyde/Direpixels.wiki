@@ -6,13 +6,13 @@
 
 ### Contents:
 
-> [General](#General) 
+> [General](#general) 
 > Player management  
 > World management  
 > Permission management  
 > Miscellaneous  
 
-### [General](#General):
+### [General](#general):
 
 /This topic covers general commands that are used more commonly/
 
