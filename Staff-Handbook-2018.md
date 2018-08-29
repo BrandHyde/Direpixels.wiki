@@ -12,7 +12,7 @@
 > Permission management  
 > Miscellaneous  
 
-### [#General](General):
+### [General](#General):
 
 /This topic covers general commands that are used more commonly/
 
