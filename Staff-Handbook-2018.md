@@ -1,49 +1,48 @@
-Direpixels handbook 2018
+# Direpixels handbook 2018
 
 /This document contains commands and their descriptions for staff use only/
 
----
+------
 
-Contents:
+### Contents:
 
-General 
+[General](#general) 
 
-Player management
+[Player management](#playermanagement)
 
-World management  
+[World management](#worldmanagement)  
 
-Permission management
+[Permission management](#permissionmanagement)
 
-Miscellaneous
+[Miscellaneous](#miscellaneous)
 
-General:
+### [General](#general):
 
-This topic covers general commands that are used more commonly
+**This topic covers general commands that are used more commonly**
 
-/help Lists all available commands available to you.
+`/help` Lists all available commands available to you.
 
-/tp <player> Teleports you to a player that is currently online.
+`/tp <player>` Teleports you to a player that is currently online.
 
-/tphere <player>  Teleport somebody to you
+`/tphere <player>`  Teleport somebody to you
 
-/invsee <player>  Peer into someone’s inventory
+`/invsee <player>`  Peer into someone’s inventory
 
-/v Go invisible (This does not stop particle effects from showing
+`/v` Go invisible (This does not stop particle effects from showing
 
-/gamemode <1/2/3> Choose what gamemode you require
+`/gamemode <1/2/3>` Choose what gamemode you require
 
-/seen <player> Shows when a player was last online
+`/seen <player>` Shows when a player was last online
 
-Player Management:
+### [Player Management](#playermanagement):
 
-This topic covers overall Player Management
+*This topic covers overall Player Management*
 
-/warn <player> <time> <reason> Example: /warn actualbrand 1d being too handsome It is important to set a timeframe otherwise the warn will last forever
+`/warn <player> <time> <reason>` Example: `/warn actualbrand 1d being too handsome` *It is important to set a timeframe otherwise the warn will last forever*
 
-/kick <player> <reason> Kicks the player (They are able to join straight back)
+`/kick <player> <reason>` Kicks the player *(They are able to join straight back)*
 
-/tempban <player> <time> <reason> Bans the player for a set amount of time
-
+`/tempban <player> <time> <reason>` Bans the player for a set amount of time
 
 
 
