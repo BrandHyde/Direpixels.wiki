@@ -6,11 +6,11 @@
 
 
 
-[Player Rules](http://google.co.uk)
+[Player Rules](https://github.com/BrandHyde/Direpixels/wiki/Server-Rules)
 
-[Staff Rules](http://google.co.uk)
+[Staff Rules](https://github.com/BrandHyde/Direpixels/wiki/Staff-Rules)
 
-[Official Staff Handbook](http://google.co.uk)
+[Official Staff Handbook](https://github.com/BrandHyde/Direpixels/wiki/Staff-Handbook-2018)
 
 [Plugin Tutorials](http://google.co.uk)
 
